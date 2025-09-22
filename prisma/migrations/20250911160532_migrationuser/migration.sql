@@ -1,0 +1,13 @@
+-- AlterTable
+ALTER TABLE `Taches` MODIFY `statut` ENUM('EN_COURS', 'TERMINEE', 'A_FAIRE') NULL DEFAULT 'EN_COURS';
+
+-- CreateTable
+CREATE TABLE `Users` (
+    `id` INTEGER NOT NULL AUTO_INCREMENT,
+    `nom` VARCHAR(191) NOT NULL,
+    `login` VARCHAR(191) NOT NULL,
+    `motDepass` VARCHAR(191) NOT NULL,
+    `statut` ENUM('ADMIN', 'ETUDIANT', 'PROFESSEUR') NOT NULL DEFAULT 'ETUDIANT',
+
+    PRIMARY KEY (`id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
